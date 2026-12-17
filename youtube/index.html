@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BuildCore Construction</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="#home" class="brand">BuildCore Construction</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span>Menu</span>
+      </button>
+      <div id="nav-links" class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" aria-labelledby="home-title">
+      <p>Professional Construction Services</p>
+      <h1 id="home-title">Building dependable spaces for tomorrow</h1>
+      <p>BuildCore Construction provides thoughtful residential and commercial construction services, with a focus on quality, safety and clear communication.</p>
+      <a href="#contact" class="button">Request a Quote</a>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About BuildCore</h2>
+      <p>BuildCore Construction is a fictional practice company committed to strong planning, skilled workmanship and reliable project delivery. Our team approach brings practical solutions to every stage of a build.</p>
+    </section>
+
+    <section id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Our Services</h2>
+      <div class="service-list">
+        <article>
+          <h3>New Construction</h3>
+          <p>Complete construction management for thoughtfully planned residential and commercial buildings.</p>
+        </article>
+        <article>
+          <h3>Renovations</h3>
+          <p>Professional interior and exterior renovations designed to improve function, comfort and appearance.</p>
+        </article>
+        <article>
+          <h3>Commercial Fit-Outs</h3>
+          <p>Efficient workspace, retail and facility fit-outs built around practical business needs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Featured Projects</h2>
+      <div class="project-list">
+        <article>
+          <div class="project-placeholder" role="img" aria-label="Project image placeholder: modern Lakeside Office Centre"></div>
+          <h3>Lakeside Office Centre</h3>
+          <p>Commercial</p>
+          <p>A fictional modern workplace completed in 2025.</p>
+        </article>
+        <article>
+          <div class="project-placeholder" role="img" aria-label="Project image placeholder: renovated Maple Street Residence"></div>
+          <h3>Maple Street Residence</h3>
+          <p>Residential Renovation</p>
+          <p>A fictional full-home renovation completed in 2024.</p>
+        </article>
+        <article>
+          <div class="project-placeholder" role="img" aria-label="Project image placeholder: new Cedar Community Hub"></div>
+          <h3>Cedar Community Hub</h3>
+          <p>Community</p>
+          <p>A fictional shared community space completed in 2025.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact Us</h2>
+      <address>
+        <p>BuildCore Construction</p>
+        <p>125 Example Avenue, Demo City, DC 10001</p>
+        <p>Phone: (555) 010-2040</p>
+        <p>Email: hello@buildcore.example</p>
+        <p>Hours: Monday–Friday, 8:00 AM–5:00 PM</p>
+      </address>
+
+      <div class="demo-enquiry">
+        <h3>Demo Enquiry</h3>
+        <p>This form is for demonstration only and does not send real messages.</p>
+        <form>
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name">
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email">
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+          </div>
+          <button type="submit" class="button">Submit Demo Enquiry</button>
+        </form>
+        <p id="demo-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>BuildCore Construction</strong></p>
+    <nav aria-label="Footer navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p>This website is a fictional practice project and not a real construction business.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
